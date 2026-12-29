@@ -1,6 +1,5 @@
 {% set name = "conda-exec" %}
-{% set version = "0.4.0" %}
-{% set python_min = "3.10" %}
+{% set version = "0.5.0" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/conda-exec/conda_exec-{{ version }}.tar.gz
-  sha256: 14b9af6c937e07403fc900eee64c85970708014efce9287765417b7e8e2cfc1c
+  sha256: 084f28a90a49d0c3eb92e218a456a35360d9e27e7ca6c6e32390f68d152fa203
 
 build:
   noarch: python
@@ -25,10 +24,10 @@ requirements:
     - hatch-vcs >=0.2.0
   run:
     - python >={{ python_min }}
-    - conda >=25.1
+    - conda >=26.10
     - packaging >=22.0
     - rich >=13.0
-    - tomli >=1.0
+    - tomli >=2.4.1
 
 test:
   imports:
